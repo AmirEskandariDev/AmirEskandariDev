@@ -1,16 +1,14 @@
-## Hi there 👋
+# Amir Eskandari
 
-<!--
-**AmirEskandariDev/AmirEskandariDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher focused on offensive security, network security and web application security.
+I build practical security tools, research vulnerabilities and document technical findings.
 
-Here are some ideas to get you started:
+## Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Offensive Security
+- Security Research
+- Network Security
+- Web Application Security
+- Security Automation
+
+Know, Build, Break, Understand.
